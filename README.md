@@ -63,7 +63,7 @@ A Nike Air Jordan themed web project focused on frontend design and user interfa
 
 - Python
 - Data Structures & Algorithms
-- Backend Development
+- Frontend Development
 - Git & GitHub
 - AI & Machine Learning
 
