@@ -23,7 +23,7 @@ I'm a passionate Information Technology student interested in software developme
 ### Programming
 - Java
 - Python
-- C/C++
+- 
 
 ### Web Development
 - HTML
